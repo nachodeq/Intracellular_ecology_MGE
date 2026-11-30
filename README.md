@@ -2,6 +2,21 @@
 
 This repository contains the data tables and scripts used for **Figure 2** and **Box 2 (Figure I)** in the review *The intracellular ecology of mobile genetic elements* (Gama et al.).
 
+## Installation and usage
+
+```bash
+git clone https://github.com/nachodeq/Intracellular_ecology_MGE.git
+cd Intracellular_ecology_MGE
+
+# Create conda environment with R and Python dependencies
+conda env create -f environment.yml
+conda activate intracellular-ecology-mge
+
+# Run analyses
+Rscript Figure_2/figure2.R
+python3 Box_2/figureI.py
+```
+
 ## Figure 2
 
 Analyses were performed on the collection of 2,478 complete bacterial genomes (95 species across 9 genera) from Ramiro-Martínez et al. (2025). Plasmid taxonomic units (PTUs) were obtained from the same work, phages were predicted with geNomad and classified at the family level using vConTACT3, and insertion sequences (ISs) were detected with digIS.

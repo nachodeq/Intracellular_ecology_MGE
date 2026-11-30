@@ -1,0 +1,16 @@
+name: intracellular-ecology-mge
+channels:
+  - conda-forge
+dependencies:
+  - r-base>=4.3
+  - r-tidyverse
+  - r-vegan
+  - r-colorspace
+  - r-patchwork
+  - r-scales
+  - python>=3.10
+  - numpy
+  - pandas
+  - scipy
+  - matplotlib
+  - biopython
