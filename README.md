@@ -33,18 +33,10 @@ Analyses were performed on the collection of 2,478 complete bacterial genomes (9
 - **Figure Ia**: fitness landscape of pOXA-48 across 35 clinical *Klebsiella pneumoniae* and *Escherichia coli* hosts ordered along their Mashtree phylogeny, compiled from Fernández-Calvet et al. (2023), Sastre-Domínguez et al. (2024), and Calvo-Villamañán et al. (2025).
 - **Figure Ib**: reaction norms of 52 plasmid-dependent alphatectiviruses across 13 bacterial hosts and the 16S rRNA host cladogram, adapted from Quinones-Olvera et al. (2024).
 
-## Software references
+## Tool references
 
 - **geNomad**: Camargo, A.P. et al. (2023) Identification of mobile genetic elements with geNomad. *Nat. Biotechnol.* 42, 1303-1312. https://doi.org/10.1038/s41587-023-01953-y
 - **vConTACT3**: Bolduc, B. et al. (2025) Machine learning enables scalable and systematic hierarchical virus taxonomy. *Nat. Biotechnol.* https://doi.org/10.1038/s41587-025-02946-9
 - **digIS**: Puterová, J. & Martínek, T. (2021) digIS: towards detecting distant and putative novel insertion sequence elements in prokaryotic genomes. *BMC Bioinformatics* 22, 258. https://doi.org/10.1186/s12859-021-04177-6
-- **Mashtree**: Katz, L.S. et al. (2019) Mashtree: a rapid comparison of whole genome sequence files. *J. Open Source Softw.* 4, 1762. https://doi.org/10.21105/joss.01762
 - **vegan**: Oksanen, J. et al. (2026) vegan: Community Ecology Package. https://doi.org/10.32614/CRAN.package.vegan
-- **tidyverse**: Wickham, H. et al. (2019) Welcome to the tidyverse. *J. Open Source Softw.* 4, 1686. https://doi.org/10.21105/joss.01686
-- **colorspace**: Zeileis, A. et al. (2020) colorspace: A Toolbox for Manipulating and Assessing Colors and Palettes. *J. Stat. Softw.* 96, 1-49. https://doi.org/10.18637/jss.v096.i01
-- **patchwork**: Pedersen, T.L. (2025) patchwork: The Composer of Plots. https://doi.org/10.32614/CRAN.package.patchwork
-- **NumPy**: Harris, C.R. et al. (2020) Array programming with NumPy. *Nature* 585, 357-362. https://doi.org/10.1038/s41586-020-2649-2
-- **pandas**: The pandas development team (2020) pandas-dev/pandas: Pandas. https://doi.org/10.5281/zenodo.3509134
-- **SciPy**: Virtanen, P. et al. (2020) SciPy 1.0: fundamental algorithms for scientific computing in Python. *Nat. Methods* 17, 261-272. https://doi.org/10.1038/s41592-019-0686-2
-- **Matplotlib**: Hunter, J.D. (2007) Matplotlib: A 2D graphics environment. *Comput. Sci. Eng.* 9, 90-95. https://doi.org/10.1109/MCSE.2007.55
-- **Biopython**: Cock, P.J.A. et al. (2009) Biopython: freely available Python tools for computational molecular biology and bioinformatics. *Bioinformatics* 25, 1422-1423. https://doi.org/10.1093/bioinformatics/btp163
+- **Mashtree**: Katz, L.S. et al. (2019) Mashtree: a rapid comparison of whole genome sequence files. *J. Open Source Softw.* 4, 1762. https://doi.org/10.21105/joss.01762
